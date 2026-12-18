@@ -1,15 +1,17 @@
 {
-  "id": "meu-jogo",
-  "nome": "Meu Jogo",
-  "frase": "Uma frase curta que dá vontade de jogar.",
-  "descricao": "Conte em um ou dois parágrafos como é o jogo. Diga se precisa de internet ou de conta.\n\nEste é o segundo parágrafo.",
+  "id": "capivara-gulosa",
+  "nome": "Capivara Gulosa",
+  "frase": "Coma todo o capim do labirinto fugindo da onça, da cobra, do lobo-guará e do jacaré.",
+  "descricao": "Capivara Gulosa é um jogo de labirinto com bichos do Brasil. A capivara precisa comer todo o capim sem ser pega pelos quatro caçadores, e cada um tem seu jeito: a onça vai direto, a cobra corta o caminho, o lobo-guará fecha o cerco e o jacaré é imprevisível.\n\nPegue o guaraná para deixar os bichos com medo e corra atrás deles. Frutas como pitanga, caju, jabuticaba e açaí valem muitos pontos.\n\nSão três labirintos (Brejo, Cerrado e Pantanal), e a cada fase os bichos ficam mais rápidos. Seus 5 melhores resultados ficam salvos no aparelho. Não precisa de internet nem de conta.\n\nNo PC, jogue com teclado ou controle. No celular, use as setas na tela ou deslize o dedo.",
   "novidades": [
     "Primeira versão."
   ],
   "capa": "imagens/capa.jpg",
   "telas": [
     "imagens/tela1.jpg",
-    "imagens/tela2.jpg"
+    "imagens/tela2.jpg",
+    "imagens/tela3.jpg",
+    "imagens/tela4.jpg"
   ],
-  "programa": "MeuJogo.exe"
+  "programa": "CapivaraGulosa.exe"
 }
